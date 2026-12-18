@@ -15,7 +15,7 @@ dnf5 -y install --allowerasing ffmpeg
 
 PKGS_CODECS="intel-media-driver openh264 mozilla-openh264 ffmpeg"
 PKGS_UTILS="igt-gpu-tools"
-PKGS_GENERAL="vim bat btop pv restic zstd nmap-ncat yt-dlp"
+PKGS_GENERAL="vim bat btop pv restic zstd nmap-ncat yt-dlp yq"
 # Set vim as default editor
 PKGS_DEFAULT_EDITOR="vim-default-editor"
 # Load the ntsync kernel module on boot
