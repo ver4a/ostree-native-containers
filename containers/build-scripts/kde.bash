@@ -11,7 +11,7 @@ dnf5 -y install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release
 dnf5 -y install --allowerasing ffmpeg
 
 PKGS_CODECS="intel-media-driver openh264 mozilla-openh264 ffmpeg"
-PKGS_UTILS="igt-gpu-tools"
+PKGS_UTILS="igt-gpu-tools flatpak-builder"
 PKGS_GENERAL="vim bat btop pv restic zstd nmap-ncat yt-dlp yq"
 # Set vim as default editor
 PKGS_DEFAULT_EDITOR="vim-default-editor"
