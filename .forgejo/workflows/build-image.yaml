@@ -14,9 +14,10 @@ jobs:
 
       - name: 'Log in to registry'
         run: >
+          echo '${{ secrets.REGISTRY_PASSWORD }}' |
           buildah login
           -u ${{ vars.REGISTRY_USERNAME }}
-          -p ${{ secrets.REGISTRY_PASSWORD }}
+          --password-stdin
           ${{ vars.REGISTRY_DOMAIN }}
 
       - name: 'Build image - onc-kde:main'
